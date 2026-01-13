@@ -1,0 +1,1 @@
+ops pkg load eyberg/java:21.0.4 -c config.json -f -n -p 9000

@@ -1,0 +1,27 @@
+{
+  "Dirs": [
+    "conf",
+    "lib",
+    "extensions",
+    "data",
+    "temp"
+  ],
+  "Args": [
+    "-jar",
+    "lib/sonar-application-2025.6.1.117629.jar"
+  ],
+  "Env": {
+    "SONAR_HOME": "/"
+  },
+  "CloudConfig": {
+    "Platform": "aws",
+    "ProjectID": "sonarqube-enterprise-unikernel",
+    "Zone": "ap-southeast-1",
+    "BucketName": "sonarqube-unikernel-s3-bucket"
+  },
+  "RunConfig": {
+    "Ports": ["9000"],
+    "Verbose": true,
+    "Memory": "8G"
+  }
+}
